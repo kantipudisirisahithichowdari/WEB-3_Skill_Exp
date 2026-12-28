@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Topology Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Network Topology Simulator</h1>
+        <p>Centralized, Decentralized and Distributed Networks</p>
+    </header>
+
+    <main>
+        <h2>Select Network Architecture</h2>
+
+        <div class="buttons">
+            <button onclick="selectNetwork('centralized')">
+                Centralized
+            </button>
+
+            <button onclick="selectNetwork('decentralized')">
+                Decentralized
+            </button>
+
+            <button onclick="selectNetwork('distributed')">
+                Distributed
+            </button>
+        </div>
+
+        <section id="networkArea">
+            <h2>Network Simulation Area</h2>
+            <p>Select a network architecture to begin.</p>
+        </section>
+
+        <section id="results">
+            <h2>Simulation Results</h2>
+            <p>Results will appear here.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
